@@ -1,8 +1,9 @@
-<img src="./assets/header.jpg" alt="Tawsif Rahman Shopnil, forward deployed engineer" width="100%" />
-
-<h1 align="center">
-  Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" />, I'm Tawsif Rahman Shopnil
-</h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.png" />
+    <img src="./assets/name-light.png" alt="Tawsif Rahman Shopnil" width="460" />
+  </picture>
+</p>
 
 <h3 align="center">Full-Stack Developer | Forward Deployed Engineer | Flutter, React & Node.js</h3>
 
@@ -90,14 +91,7 @@ I like owning a problem from architecture through deployment and support, and bu
 
 ---
 
-# 💼 Professional Experience
-
-## 🟠 Junior Software Engineer
-### Orange Solutions Ltd. &nbsp;|&nbsp; Dhaka, Bangladesh &nbsp;|&nbsp; Mar 2024 – Present
-
-Working on enterprise-scale software solutions, mobile applications, backend systems, cloud deployments, and AI-powered products.
-
----
+# 🚀 Featured Projects
 
 ### 🍽️ UniDash – Multi-Vendor Restaurant Ordering Ecosystem
 
@@ -150,142 +144,7 @@ The customer app is published on **Google Play** and the **Apple App Store**.
 
 ---
 
-### 🏘️ Amar Mahallah – Hyperlocal Marketplace
-
-<img src="./assets/amar-mahallah.jpg" alt="Amar Mahallah app screens" width="100%" />
-
-Hyperlocal marketplace platform connecting nearby vendors with customers.
-
-**My Contributions**
-
-- Mobile Application Development
-- Shared API Development
-- Vendor Management Systems
-- Order Processing Workflows
-- Proximity-Based Vendor Discovery
-- Customer & Merchant Features
-
-**Live Apps**
-
-<a href="https://play.google.com/store/apps/details?id=com.amar_mahallah.amar_mahallah">
-  <img src="https://img.shields.io/badge/Google_Play-Download-3DDC84?style=for-the-badge&logo=google-play&logoColor=white" />
-</a>
-<a href="https://apps.apple.com/us/app/amar-mahallah/id6737305293">
-  <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" />
-</a>
-
----
-
-### 🏢 Enterprise Bill Tracking System
-
-<img src="./assets/bill-tracking.jpg" alt="Enterprise Bill Tracking web app" width="100%" />
-
-Procurement and supply-chain management platform, built from scratch.
-
-**My Contributions**
-
-- System Architecture Design
-- Laravel Backend Development
-- React Frontend Development
-- Purchase Order Management
-- Goods Received Note (GRN) Tracking
-- Stock Return Note (SRN) Tracking
-- Reporting & Analytics Dashboards
-
----
-
-### 📊 My Gazi – Sales & Workforce Management
-
-<img src="./assets/my-gazi.jpg" alt="My Gazi app screens" width="100%" />
-
-Sales and workforce management platform for **Gazi Group**.
-
-**Features**
-
-- Territory Sales Officer Tracking
-- Secondary Sales Reporting
-- Payroll Management
-- Attendance Monitoring
-- Leave Management
-- Workforce Analytics
-
-**Live Apps**
-
-<a href="https://play.google.com/store/apps/details?id=com.osl.gazi_sales_app">
-  <img src="https://img.shields.io/badge/Google_Play-Download-3DDC84?style=for-the-badge&logo=google-play&logoColor=white" />
-</a>
-<a href="https://apps.apple.com/us/app/gazi-sales/id6502892439">
-  <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" />
-</a>
-
----
-
-### 🏥 eJOTNO – Healthcare Platform
-
-<img src="./assets/ejotno.jpg" alt="eJOTNO app screens" width="100%" />
-
-Healthcare platform connecting patients with doctors and caregivers.
-
-**My Contributions**
-
-- Complete Flutter Application Development
-- API Integration
-- Authentication & Authorization
-- Role-Based Workflows
-- Appointment Management
-- User Experience Implementation
-
-**Live Apps**
-
-<a href="https://play.google.com/store/apps/details?id=com.osl.ejotno">
-  <img src="https://img.shields.io/badge/Google_Play-Download-3DDC84?style=for-the-badge&logo=google-play&logoColor=white" />
-</a>
-<a href="https://apps.apple.com/us/app/ejotno/id6741751239">
-  <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" />
-</a>
-
----
-
-## 🟡 Software Development Intern
-### Orange Solutions Ltd. &nbsp;|&nbsp; Dhaka, Bangladesh &nbsp;|&nbsp; Jan 2024 – Mar 2024
-
-### 🏟️ Courtside Bangladesh – Sports, Dining & Entertainment Platform
-
-<img src="./assets/courtside.jpg" alt="Courtside app screens" width="100%" />
-
-Sports, gaming and event booking in one platform.
-
-**My Contributions**
-
-- Built the complete Laravel + React Administration Panel
-- Implemented Role-Based Access Control (RBAC)
-- Venue Management System
-- Event Management System
-- Booking Management System
-- Ticketing Administration Features
-- Contributed to Flutter Customer App
-- Contributed to Flutter Cashier POS Application
-
----
-
-## 🔵 Junior Software Engineer (Contract)
-### Swinroll Network Technologies Co., Ltd. &nbsp;|&nbsp; Hangzhou, China (Remote) &nbsp;|&nbsp; Jul 2023 – Jan 2024
-
-**Responsibilities**
-
-- Flutter Mobile Development
-- Android App Publishing
-- Laravel API Development
-- React Dashboard Development
-- Firebase Integration
-- Push Notification Systems
-- GitHub Actions CI/CD
-
----
-
-# 🚀 Featured Products & Projects
-
-## 💰 Pocket Hishab – AI-Powered Personal Finance
+### 💰 Pocket Hishab – AI-Powered Personal Finance
 
 <img src="./assets/pocket-hishab.jpg" alt="Pocket Hishab app screens" width="100%" />
 
@@ -318,7 +177,7 @@ Sports, gaming and event booking in one platform.
 
 ---
 
-## 🌱 HabitUp – Habit Tracker
+### 🌱 HabitUp – Habit Tracker
 
 <img src="./assets/habitup.jpg" alt="HabitUp app screens" width="100%" />
 
@@ -348,7 +207,7 @@ Sports, gaming and event booking in one platform.
 
 ---
 
-## 🧩 Decode – On-Device AI Text Analyzer
+### 🧩 Decode – On-Device AI Text Analyzer
 
 <img src="./assets/decode.jpg" alt="Decode app screens" width="100%" />
 
@@ -377,7 +236,7 @@ Sports, gaming and event booking in one platform.
 
 ---
 
-## 🧳 TourifyX – Travel Marketplace & Tour Booking
+### 🧳 TourifyX – Travel Marketplace & Tour Booking
 
 <img src="./assets/tourifyx.jpg" alt="TourifyX app screens" width="100%" />
 
@@ -413,7 +272,50 @@ Sports, gaming and event booking in one platform.
 
 ---
 
-## 📈 ZAB Prottoy – Investor App
+### 🏥 eJOTNO – Healthcare Platform
+
+<img src="./assets/ejotno.jpg" alt="eJOTNO app screens" width="100%" />
+
+Healthcare platform connecting patients with doctors and caregivers.
+
+**My Contributions**
+
+- Complete Flutter Application Development
+- API Integration
+- Authentication & Authorization
+- Role-Based Workflows
+- Appointment Management
+- User Experience Implementation
+
+**Live Apps**
+
+<a href="https://ejotno.com/">
+  <img src="https://img.shields.io/badge/Website-Visit-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://play.google.com/store/apps/details?id=com.osl.ejotno">
+  <img src="https://img.shields.io/badge/Google_Play-Download-3DDC84?style=for-the-badge&logo=google-play&logoColor=white" />
+</a>
+<a href="https://apps.apple.com/us/app/ejotno/id6741751239">
+  <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" />
+</a>
+
+---
+
+### 🏦 ZAB BOT – Investor App for Securities Firms
+
+<img src="./assets/zab-bot.jpg" alt="ZAB BOT app screens" width="100%" />
+
+> The same investor platform for other brokerages, used by **10 securities firms**.
+
+**Live Apps**
+
+<a href="https://play.google.com/store/apps/details?id=com.osl.oslzabbot">
+  <img src="https://img.shields.io/badge/Google_Play-Download-3DDC84?style=for-the-badge&logo=google-play&logoColor=white" />
+</a>
+
+---
+
+### 📈 ZAB Prottoy – Investor App
 
 <img src="./assets/zab-prottoy.jpg" alt="ZAB Prottoy app screens" width="100%" />
 
@@ -433,25 +335,59 @@ Sports, gaming and event booking in one platform.
 
 ---
 
-## 🏦 ZAB BOT – Investor App for Securities Firms
+### 🏘️ Amar Mahallah – Hyperlocal Marketplace
 
-<img src="./assets/zab-bot.jpg" alt="ZAB BOT app screens" width="100%" />
+<img src="./assets/amar-mahallah.jpg" alt="Amar Mahallah app screens" width="100%" />
 
-> The same investor platform for other brokerages, used by **10 securities firms**.
+Hyperlocal marketplace platform connecting nearby vendors with customers.
+
+**My Contributions**
+
+- Mobile Application Development
+- Shared API Development
+- Vendor Management Systems
+- Order Processing Workflows
+- Proximity-Based Vendor Discovery
+- Customer & Merchant Features
 
 **Live Apps**
 
-<a href="https://play.google.com/store/apps/details?id=com.osl.oslzabbot">
+<a href="https://amarmahallah.com/">
+  <img src="https://img.shields.io/badge/Website-Visit-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://play.google.com/store/apps/details?id=com.amar_mahallah.amar_mahallah">
   <img src="https://img.shields.io/badge/Google_Play-Download-3DDC84?style=for-the-badge&logo=google-play&logoColor=white" />
+</a>
+<a href="https://apps.apple.com/us/app/amar-mahallah/id6737305293">
+  <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" />
 </a>
 
 ---
 
-## 🛢️ Petronas Sales Force – Field Sales
+### 🏟️ Courtside Bangladesh – Sports, Dining & Entertainment Platform
+
+<img src="./assets/courtside.jpg" alt="Courtside app screens" width="100%" />
+
+Sports, gaming and event booking in one platform.
+
+**My Contributions**
+
+- Built the complete Laravel + React Administration Panel
+- Implemented Role-Based Access Control (RBAC)
+- Venue Management System
+- Event Management System
+- Booking Management System
+- Ticketing Administration Features
+- Built the Flutter Booking App
+- Built the Flutter Cashier POS App
+
+---
+
+### 🛢️ Petronas Sales Force – Field Sales
 
 <img src="./assets/petronas-sales-force.jpg" alt="Petronas Sales Force app screens" width="100%" />
 
-> Sales force app for field teams and their approvers, for Petronas lubricants in Bangladesh.
+> Sales force app for field teams and their approvers, for Petronas lubricants in Bangladesh, with a web panel for mechanic records and reports.
 
 **Features**
 
@@ -467,7 +403,33 @@ Sports, gaming and event booking in one platform.
 
 ---
 
-## 🛒 Orange MPOS – Cloud Web POS & Android POS
+### 📊 My Gazi – Sales & Workforce Management
+
+<img src="./assets/my-gazi.jpg" alt="My Gazi app screens" width="100%" />
+
+Sales and workforce management platform for **Gazi Group**.
+
+**Features**
+
+- Territory Sales Officer Tracking
+- Secondary Sales Reporting
+- Payroll Management
+- Attendance Monitoring
+- Leave Management
+- Workforce Analytics
+
+**Live Apps**
+
+<a href="https://play.google.com/store/apps/details?id=com.osl.gazi_sales_app">
+  <img src="https://img.shields.io/badge/Google_Play-Download-3DDC84?style=for-the-badge&logo=google-play&logoColor=white" />
+</a>
+<a href="https://apps.apple.com/us/app/gazi-sales/id6502892439">
+  <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" />
+</a>
+
+---
+
+### 🛒 Orange MPOS – Cloud Web POS & Android POS
 
 <img src="./assets/orange-mpos.jpg" alt="Orange MPOS web point of sale" width="100%" />
 
@@ -486,6 +448,77 @@ Sports, gaming and event booking in one platform.
 - 📦 Item & Price Management
 - 💳 Cash & Card Payment
 - 📲 Sunmi Device Support
+
+---
+
+### 🏢 Enterprise Bill Tracking System
+
+<img src="./assets/bill-tracking.jpg" alt="Enterprise Bill Tracking web app" width="100%" />
+
+Procurement and supply-chain management platform, built from scratch.
+
+**My Contributions**
+
+- System Architecture Design
+- Laravel Backend Development
+- React Frontend Development
+- Purchase Order Management
+- Goods Received Note (GRN) Tracking
+- Stock Return Note (SRN) Tracking
+- Reporting & Analytics Dashboards
+
+---
+
+### 🧾 Unimart Customer Portal
+
+<img src="./assets/unimart-customer-portal.jpg" alt="Unimart Customer Portal in a browser" width="100%" />
+
+> Web portal that registers a customer against a store invoice.
+
+**Tech Stack**
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+
+**Features**
+
+- 🔗 Invoice-Linked Registration
+- 🗺️ District & Area Lookup
+- ✅ Age, Mobile & Invoice Checks
+
+---
+
+# 💼 Professional Experience
+
+## 🟠 Junior Software Engineer
+### Orange Solutions Ltd. &nbsp;|&nbsp; Dhaka, Bangladesh &nbsp;|&nbsp; Mar 2024 – Present
+
+Working on enterprise-scale software solutions, mobile applications, backend systems, cloud deployments, and AI-powered products.
+
+**Projects:** UniDash, eJOTNO, ZAB BOT, ZAB Prottoy, Amar Mahallah, Petronas Sales Force, My Gazi, Orange MPOS, Enterprise Bill Tracking, and Unimart Customer Portal
+
+---
+
+## 🟡 Software Development Intern
+### Orange Solutions Ltd. &nbsp;|&nbsp; Dhaka, Bangladesh &nbsp;|&nbsp; Jan 2024 – Mar 2024
+
+**Projects:** Courtside Bangladesh, including the Laravel + React administration panel, the Flutter booking app, and the Cashier POS app
+
+---
+
+## 🔵 Junior Software Engineer (Contract)
+### Swinroll Network Technologies Co., Ltd. &nbsp;|&nbsp; Hangzhou, China (Remote) &nbsp;|&nbsp; Jul 2023 – Jan 2024
+
+**Responsibilities**
+
+- Flutter Mobile Development
+- Android App Publishing
+- Laravel API Development
+- React Dashboard Development
+- Firebase Integration
+- Push Notification Systems
+- GitHub Actions CI/CD
 
 ---
 
