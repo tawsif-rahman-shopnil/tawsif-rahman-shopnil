@@ -344,13 +344,14 @@ Healthcare platform connecting patients with doctors and caregivers.
 
 ### 🏘️ Amar Mahallah – Hyperlocal Marketplace
 
-<img src="./assets/amar-mahallah.jpg" alt="Amar Mahallah app screens" width="100%" />
+<img src="./assets/amar-mahallah.jpg" alt="Amar Mahallah website, admin panel and app screens" width="100%" />
 
 Hyperlocal marketplace platform connecting nearby vendors with customers.
 
 **My Contributions**
 
 - Mobile Application Development
+- Web Admin Panel for orders, items, vendors, offers, and delivery charges
 - Shared API Development
 - Vendor Management Systems
 - Order Processing Workflows
