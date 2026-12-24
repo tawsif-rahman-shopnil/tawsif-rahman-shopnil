@@ -1,8 +1,10 @@
+<img src="./assets/header.jpg" alt="Tawsif Rahman Shopnil, forward deployed engineer" width="100%" />
+
 <h1 align="center">
   Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" />, I'm Tawsif Rahman Shopnil
 </h1>
 
-<h3 align="center">Full-Stack & AI Engineer | AI-Powered Products | Open to Forward Deployed Engineer Roles</h3>
+<h3 align="center">Full-Stack Developer | Forward Deployed Engineer | Flutter, React & Node.js</h3>
 
 <br/>
 
@@ -24,11 +26,11 @@
 
 ## 🚀 About Me
 
-I'm a **Full-Stack & AI Engineer** with **2+ years** of professional experience building mobile applications, enterprise software, web platforms, and backend systems.
+I'm a **Full-Stack Developer and Forward Deployed Engineer** with **2+ years** of professional experience building mobile applications, enterprise software, web platforms, and backend systems.
 
-My primary expertise is in **Flutter, React, Laravel, Node.js, and FastAPI**. I've delivered enterprise-grade solutions for **United Group, Gazi Group, First Capital Securities**, restaurant chains, and travel platforms across Bangladesh — and independently designed, built, and published **three AI-powered apps**, with LLM features that range from cloud APIs to a model running on the phone.
+My primary expertise is in **Flutter, React, Laravel, Node.js, and FastAPI**. I've delivered enterprise-grade solutions for **Gazi Group, First Capital Securities**, restaurant chains, and travel platforms across Bangladesh — and independently designed, built, and published **three AI-powered apps**, with LLM features that range from cloud APIs to a model running on the phone.
 
-I like owning a problem from architecture through deployment and support, and building practical AI features with structured output, fallbacks, and human review. I am open to **full-stack, AI, and Forward Deployed Engineer** roles.
+I like owning a problem from architecture through deployment and support, and building practical AI features with structured output, fallbacks, and human review. I am open to **full-stack and Forward Deployed Engineer** roles.
 
 ---
 
@@ -37,7 +39,7 @@ I like owning a problem from architecture through deployment and support, and bu
 🚀 &nbsp; Delivered **10+ Production Applications**  
 📱 &nbsp; **8+ Apps Live** on Google Play Store & Apple App Store  
 🤖 &nbsp; Independently Built & Published **3 AI-Powered Apps** (Gemini, Groq & on-device Gemma)  
-🏢 &nbsp; Delivered **Enterprise Solutions** for United Group, Gazi Group & First Capital Securities  
+🏢 &nbsp; Delivered **Enterprise Solutions** for Gazi Group & First Capital Securities  
 🍽️ &nbsp; Built Restaurant Ordering, Healthcare, Fintech, Travel, POS & Marketplace Platforms  
 ☁️ &nbsp; Experience with **AWS & CI/CD Pipelines**
 
@@ -52,22 +54,22 @@ I like owning a problem from architecture through deployment and support, and bu
 
 ### 🌐 Frontend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind" />
+  <img src="https://skillicons.dev/icons?i=react,ts,js,svelte,html,css,tailwind" />
 </p>
 
 ### ⚙️ Backend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,nestjs,python,django,flask,fastapi" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,fastapi" />
 </p>
 
 ### 🗄️ Databases
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,prisma,sqlite" />
 </p>
 
 ### ☁️ Cloud & DevOps
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,git,github,githubactions,firebase,supabase" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,githubactions,firebase,supabase" />
 </p>
 
 ### 🧰 Development Tools
@@ -91,13 +93,15 @@ I like owning a problem from architecture through deployment and support, and bu
 # 💼 Professional Experience
 
 ## 🟠 Junior Software Engineer
-### Orange Solutions Limited (OSL), United Group &nbsp;|&nbsp; Dhaka, Bangladesh &nbsp;|&nbsp; Mar 2024 – Present
+### Orange Solutions Ltd. &nbsp;|&nbsp; Dhaka, Bangladesh &nbsp;|&nbsp; Mar 2024 – Present
 
 Working on enterprise-scale software solutions, mobile applications, backend systems, cloud deployments, and AI-powered products.
 
 ---
 
 ### 🍽️ UniDash – Multi-Vendor Restaurant Ordering Ecosystem
+
+<img src="./assets/unidash.jpg" alt="UniDash app screens" width="100%" />
 
 A complete restaurant management ecosystem consisting of:
 
@@ -115,7 +119,7 @@ A complete restaurant management ecosystem consisting of:
 ✅ Developed the **UniDash Website** at [unidash360.com](https://unidash360.com/)  
 ✅ Solely developed the **Rider Delivery Application** using Flutter  
 ✅ Solely developed the **Real-Time Order Display System** used in kitchens and restaurants  
-✅ Solely developed the **React-based Administration Panel**  
+✅ Solely developed the **Web Administration Panel**  
 ✅ Solely developed the **Node.js Menu Synchronization Microservice**  
 ✅ Collaborated on the **Customer Mobile Application**  
 ✅ Collaborated on the **Laravel Backend APIs**  
@@ -148,6 +152,8 @@ The customer app is published on **Google Play** and the **Apple App Store**.
 
 ### 🏘️ Amar Mahallah – Hyperlocal Marketplace
 
+<img src="./assets/amar-mahallah.jpg" alt="Amar Mahallah app screens" width="100%" />
+
 Hyperlocal marketplace platform connecting nearby vendors with customers.
 
 **My Contributions**
@@ -170,9 +176,11 @@ Hyperlocal marketplace platform connecting nearby vendors with customers.
 
 ---
 
-### 🏢 United Enterprise Bill Tracking System
+### 🏢 Enterprise Bill Tracking System
 
-Procurement and supply-chain management platform developed for **United Group**.
+<img src="./assets/bill-tracking.jpg" alt="Enterprise Bill Tracking web app" width="100%" />
+
+Procurement and supply-chain management platform, built from scratch.
 
 **My Contributions**
 
@@ -187,6 +195,8 @@ Procurement and supply-chain management platform developed for **United Group**.
 ---
 
 ### 📊 My Gazi – Sales & Workforce Management
+
+<img src="./assets/my-gazi.jpg" alt="My Gazi app screens" width="100%" />
 
 Sales and workforce management platform for **Gazi Group**.
 
@@ -212,6 +222,8 @@ Sales and workforce management platform for **Gazi Group**.
 
 ### 🏥 eJOTNO – Healthcare Platform
 
+<img src="./assets/ejotno.jpg" alt="eJOTNO app screens" width="100%" />
+
 Healthcare platform connecting patients with doctors and caregivers.
 
 **My Contributions**
@@ -234,12 +246,14 @@ Healthcare platform connecting patients with doctors and caregivers.
 
 ---
 
-## 🟡 Software Engineering Intern
-### Orange Solutions Limited (OSL), United Group &nbsp;|&nbsp; Dhaka, Bangladesh &nbsp;|&nbsp; Jan 2024 – Mar 2024
+## 🟡 Software Development Intern
+### Orange Solutions Ltd. &nbsp;|&nbsp; Dhaka, Bangladesh &nbsp;|&nbsp; Jan 2024 – Mar 2024
 
 ### 🏟️ Courtside Bangladesh – Sports, Dining & Entertainment Platform
 
-Built under **United Group**.
+<img src="./assets/courtside.jpg" alt="Courtside app screens" width="100%" />
+
+Sports, gaming and event booking in one platform.
 
 **My Contributions**
 
@@ -254,7 +268,7 @@ Built under **United Group**.
 
 ---
 
-## 🔵 Software Engineer (Contract)
+## 🔵 Junior Software Engineer (Contract)
 ### Swinroll Network Technologies Co., Ltd. &nbsp;|&nbsp; Hangzhou, China (Remote) &nbsp;|&nbsp; Jul 2023 – Jan 2024
 
 **Responsibilities**
@@ -272,6 +286,8 @@ Built under **United Group**.
 # 🚀 Featured Products & Projects
 
 ## 💰 Pocket Hishab – AI-Powered Personal Finance
+
+<img src="./assets/pocket-hishab.jpg" alt="Pocket Hishab app screens" width="100%" />
 
 > A personal finance app that turns bKash, Nagad, Rocket, and bank SMS into structured transactions.
 
@@ -304,6 +320,8 @@ Built under **United Group**.
 
 ## 🌱 HabitUp – Habit Tracker
 
+<img src="./assets/habitup.jpg" alt="HabitUp app screens" width="100%" />
+
 > Small habits. A fuller life. Built independently, from concept and design to publishing.
 
 **Features**
@@ -332,6 +350,8 @@ Built under **United Group**.
 
 ## 🧩 Decode – On-Device AI Text Analyzer
 
+<img src="./assets/decode.jpg" alt="Decode app screens" width="100%" />
+
 > Decode helps you look at a text, chat screenshot, or everyday situation and separate facts from assumptions. The AI runs on your phone.
 
 **Features**
@@ -358,6 +378,8 @@ Built under **United Group**.
 ---
 
 ## 🧳 TourifyX – Travel Marketplace & Tour Booking
+
+<img src="./assets/tourifyx.jpg" alt="TourifyX app screens" width="100%" />
 
 > Complete tour booking system built end-to-end as a client project: travelers discover and book tour packages from a Flutter app, admins manage everything from a React back office, all backed by one Node.js API.
 
@@ -391,17 +413,17 @@ Built under **United Group**.
 
 ---
 
-## 📈 ZAB Prottoy – Securities Trading Platform
+## 📈 ZAB Prottoy – Investor App
 
-> Developed for **First Capital Securities Ltd.** — currently adopted by multiple BSEC-registered securities firms.
+<img src="./assets/zab-prottoy.jpg" alt="ZAB Prottoy app screens" width="100%" />
+
+> View-only investor app for **First Capital Securities Ltd.**
 
 **Features**
 
-- 📡 Real-Time Market Data
-- 💼 Portfolio Tracking
-- 📤 Buy & Sell Order Placement
-- 📊 Trading Dashboard
-- 🔒 Secure Financial Transactions
+- 📊 Share Prices & Candlestick Charts
+- 💼 Portfolio & Ledger Reports
+- 🔒 View-Only by Design
 
 **Live Apps**
 
@@ -411,24 +433,59 @@ Built under **United Group**.
 
 ---
 
-## 🛒 Orange MPOS Cloud & Orange MPOS – POS Ecosystem
+## 🏦 ZAB BOT – Investor App for Securities Firms
 
-> Retail & Restaurant POS Ecosystem
+<img src="./assets/zab-bot.jpg" alt="ZAB BOT app screens" width="100%" />
 
-**Tech Stack**
+> The same investor platform for other brokerages, used by **10 securities firms**.
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**Live Apps**
+
+<a href="https://play.google.com/store/apps/details?id=com.osl.oslzabbot">
+  <img src="https://img.shields.io/badge/Google_Play-Download-3DDC84?style=for-the-badge&logo=google-play&logoColor=white" />
+</a>
+
+---
+
+## 🛢️ Petronas Sales Force – Field Sales
+
+<img src="./assets/petronas-sales-force.jpg" alt="Petronas Sales Force app screens" width="100%" />
+
+> Sales force app for field teams and their approvers, for Petronas lubricants in Bangladesh.
 
 **Features**
 
-- 📦 Inventory Management
-- 💰 Sales Tracking & Invoice Generation
-- 🖥️ Multi-Device Synchronization
+- 🧾 Customer Orders & Deposits
+- 🎯 Targets & Achievement
+- 🕘 Attendance & Leave
+
+**Live Apps**
+
+<a href="https://play.google.com/store/apps/details?id=com.osl.petronas_project">
+  <img src="https://img.shields.io/badge/Google_Play-Download-3DDC84?style=for-the-badge&logo=google-play&logoColor=white" />
+</a>
+
+---
+
+## 🛒 Orange MPOS – Cloud Web POS & Android POS
+
+<img src="./assets/orange-mpos.jpg" alt="Orange MPOS web point of sale" width="100%" />
+
+> Restaurant point of sale on the web, with a Flutter client for Sunmi hardware.
+
+**Tech Stack**
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+
+**Features**
+
+- 🍽️ Table Orders & Kitchen Tickets
+- 📦 Item & Price Management
+- 💳 Cash & Card Payment
 - 📲 Sunmi Device Support
-- 📊 Real-Time Reporting
 
 ---
 
