@@ -27,7 +27,7 @@
 
 ## 🚀 About Me
 
-I'm a **Full-Stack Developer and Forward Deployed Engineer** with **2+ years** of professional experience building mobile applications, enterprise software, web platforms, and backend systems.
+I'm a **Full-Stack Developer and Forward Deployed Engineer** with **3+ years** of professional experience building mobile applications, enterprise software, web platforms, and backend systems.
 
 My primary expertise is in **Flutter, React, Laravel, Node.js, and FastAPI**. I've delivered enterprise-grade solutions for **Gazi Group, First Capital Securities**, restaurant chains, and travel platforms across Bangladesh — and independently designed, built, and published **three AI-powered apps**, with LLM features that range from cloud APIs to a model running on the phone.
 
@@ -150,6 +150,8 @@ The customer app is published on **Google Play** and the **Apple App Store**.
 
 > A personal finance app that turns bKash, Nagad, Rocket, and bank SMS into structured transactions.
 
+📖 [Read the guide: how to track income and expenses in taka](https://tawsifrahmanshopnil.com/apps/pocket-hishab/)
+
 **Features**
 
 - 🤖 Gemini SMS Parsing with a Rule-Based Fallback
@@ -183,6 +185,8 @@ The customer app is published on **Google Play** and the **Apple App Store**.
 
 > Small habits. A fuller life. Built independently, from concept and design to publishing.
 
+📖 [Read the guide: how to keep a habit going on hard days](https://tawsifrahmanshopnil.com/apps/habitup/)
+
 **Features**
 
 - ✅ Flexible Habit & Routine Planning
@@ -212,6 +216,8 @@ The customer app is published on **Google Play** and the **Apple App Store**.
 <img src="./assets/decode.jpg" alt="Decode app screens" width="100%" />
 
 > Decode helps you look at a text, chat screenshot, or everyday situation and separate facts from assumptions. The AI runs on your phone.
+
+📖 [Read the guide: how to read a message without guessing](https://tawsifrahmanshopnil.com/apps/decode/)
 
 **Features**
 
