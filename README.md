@@ -70,7 +70,7 @@ I like owning a problem from architecture through deployment and support, and bu
 
 ### ☁️ Cloud & DevOps
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,githubactions,firebase,supabase" />
+  <img src="https://skillicons.dev/icons?i=aws,git,github,githubactions,firebase,supabase" />
 </p>
 
 ### 🧰 Development Tools
@@ -104,7 +104,8 @@ A complete restaurant management ecosystem consisting of:
 - Rider Delivery Application
 - Restaurant Admin Panel
 - KIOSK Self Ordering System
-- Real-Time Kitchen Display System
+- Real-Time Order Display System
+- Automatic KOT Printing on Sunmi V2s Plus
 - Laravel Backend APIs
 - Menu Synchronization Services
 
@@ -112,7 +113,7 @@ A complete restaurant management ecosystem consisting of:
 
 ✅ Developed the **UniDash Website** at [unidash360.com](https://unidash360.com/)  
 ✅ Solely developed the **Rider Delivery Application** using Flutter  
-✅ Solely developed the **Real-Time Order Display System** used in kitchens and restaurants  
+✅ Solely developed the **Real-Time Order Display System** used on restaurant TV screens  
 ✅ Solely developed the **Web Administration Panel**  
 ✅ Solely developed the **Node.js Menu Synchronization Microservice**  
 ✅ Collaborated on the **Customer Mobile Application**  
