@@ -394,7 +394,7 @@ Sports, gaming and event booking in one platform.
 
 <img src="./assets/petronas-sales-force.jpg" alt="Petronas Sales Force app screens" width="100%" />
 
-> Sales force app for field teams and their approvers, for Petronas lubricants in Bangladesh, with a web panel for mechanic records and reports.
+> Built for **United Lube Oil Ltd.**, the PETRONAS lubricants distributor in Bangladesh. Sales force app for field teams and their approvers, with a web panel for mechanic records and reports.
 
 **Features**
 
