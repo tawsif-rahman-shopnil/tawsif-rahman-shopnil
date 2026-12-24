@@ -2,7 +2,7 @@
   Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" />, I'm Tawsif Rahman Shopnil
 </h1>
 
-<h3 align="center">Full Stack Software Engineer | Flutter Specialist | AI-Powered Product Builder</h3>
+<h3 align="center">Full-Stack & AI Engineer | AI-Powered Products | Open to Forward Deployed Engineer Roles</h3>
 
 <br/>
 
@@ -24,11 +24,11 @@
 
 ## 🚀 About Me
 
-I'm a **Full Stack Software Engineer** with **2+ years** of professional experience building scalable mobile applications, enterprise software, web platforms, and backend systems.
+I'm a **Full-Stack & AI Engineer** with **2+ years** of professional experience building mobile applications, enterprise software, web platforms, and backend systems.
 
-My primary expertise is in **Flutter, React, Laravel, Node.js, and FastAPI**. I've delivered enterprise-grade solutions for **United Group, Gazi Group, First Capital Securities**, restaurant chains, and travel platforms across Bangladesh — and independently designed, built, and published **three AI-powered apps** to Google Play and the Apple App Store.
+My primary expertise is in **Flutter, React, Laravel, Node.js, and FastAPI**. I've delivered enterprise-grade solutions for **United Group, Gazi Group, First Capital Securities**, restaurant chains, and travel platforms across Bangladesh — and independently designed, built, and published **three AI-powered apps**, with LLM features that range from cloud APIs to a model running on the phone.
 
-I enjoy building products from idea to production, integrating AI into real-world applications, and solving complex business problems through software.
+I like owning a problem from architecture through deployment and support, and building practical AI features with structured output, fallbacks, and human review. I am open to **full-stack, AI, and Forward Deployed Engineer** roles.
 
 ---
 
@@ -36,7 +36,7 @@ I enjoy building products from idea to production, integrating AI into real-worl
 
 🚀 &nbsp; Delivered **10+ Production Applications**  
 📱 &nbsp; **8+ Apps Live** on Google Play Store & Apple App Store  
-🤖 &nbsp; Independently Built & Published **3 AI-Powered Apps** (Gemini & OpenAI APIs)  
+🤖 &nbsp; Independently Built & Published **3 AI-Powered Apps** (Gemini, Groq & on-device Gemma)  
 🏢 &nbsp; Delivered **Enterprise Solutions** for United Group, Gazi Group & First Capital Securities  
 🍽️ &nbsp; Built Restaurant Ordering, Healthcare, Fintech, Travel, POS & Marketplace Platforms  
 ☁️ &nbsp; Experience with **AWS & CI/CD Pipelines**
@@ -79,7 +79,10 @@ I enjoy building products from idea to production, integrating AI into real-worl
 <p>
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/On--Device_Gemma-4285F4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/llama.cpp-333333?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge" />
   <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot" />
 </p>
 
@@ -270,13 +273,14 @@ Built under **United Group**.
 
 ## 💰 Pocket Hishab – AI-Powered Personal Finance
 
-> Pocket Hishab helps users understand spending behavior through AI-generated financial insights and analytics.
+> A personal finance app that turns bKash, Nagad, Rocket, and bank SMS into structured transactions.
 
 **Features**
 
-- 🤖 Gemini AI Spending Analysis
+- 🤖 Gemini SMS Parsing with a Rule-Based Fallback
+- 👀 User Review for Unclear Transactions
+- 📊 AI Spending Insights, Wallets & Budgets
 - 💸 Expense & Income Tracking
-- 📊 Financial Insights & Budget Planning
 - 🏆 Savings Score & Achievement System
 - 🔐 Biometric Authentication
 - 📱 Modern Cross-Platform Experience
@@ -298,24 +302,25 @@ Built under **United Group**.
 
 ---
 
-## 🌱 Serein – AI-Powered Habit Tracker
+## 🌱 HabitUp – Habit Tracker
 
-> Built independently from concept, design, development, deployment, and publishing.
+> Small habits. A fuller life. Built independently, from concept and design to publishing.
 
 **Features**
 
-- 🤖 AI Habit Recommendations
-- ✅ Smart Habit Tracking & Streak Monitoring
-- 📈 Completion Analytics
-- 🔄 Offline-First Synchronization
-- 💳 Subscription Management
-- 🔐 Secure Data Storage
+- ✅ Flexible Habit & Routine Planning
+- ⏱️ Focus Timers
+- 🪜 Rescue Ladder with Smaller Starter Steps
+- 📈 Consistency & Streak History (7, 30 & 90 days)
+- ⏰ Custom Alarms & Quiet Hours
+- 🤝 Accountability Mates with Selective Sharing
+- 🤖 Opt-In AI Mate (LLM behind a Supabase Edge Function)
 
 **Tech Stack**
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![AI](https://img.shields.io/badge/AI-Powered-FF6B6B?style=flat-square)
+![LLM](https://img.shields.io/badge/LLM-Edge_Function-F55036?style=flat-square)
 
 **Live Apps**
 
@@ -325,31 +330,24 @@ Built under **United Group**.
 
 ---
 
-## 🧩 Decode – Understand Why
+## 🧩 Decode – On-Device AI Text Analyzer
 
-> Decode helps you understand why a situation likely happened — without turning it into therapy or telling you what to do. Built for people who replay conversations, overthink decisions, or get stuck on "what did that mean?"
-
-**How It Works**
-
-1. Type what happened (work, friends, dating, family, school — any everyday situation)
-2. Optionally answer up to 2 neutral clarifying questions
-3. Get a clear breakdown across 4 sections: Most Likely Reasons (Ranked), What This Usually Means, What You Might Be Assuming Incorrectly, and Common Pattern This Matches
+> Decode helps you look at a text, chat screenshot, or everyday situation and separate facts from assumptions. The AI runs on your phone.
 
 **Features**
 
-- 🧠 AI-Generated Situational Breakdown (cautious, non-diagnostic language)
-- 📋 4-Section Structured Explanations
-- 🔄 Free & Pro Tiers (3 decodes/day free, unlimited on Pro)
-- 📝 Decode History (last 3 free, unlimited on Pro)
-- 🔗 Sanitized Summary Sharing & Copy
-- 🔐 Anonymous-by-Default Auth with Optional Email Sync
-- 📴 Offline Viewing for Saved History
+- 🧠 Gemma 4 Running On-Device through llama.cpp
+- 🖼️ Chat Screenshot Analysis
+- 🔍 Guided Reality Check that Works without the Model
+- ✍️ Tone Check before Sending
+- 🔐 Encrypted Local History (SQLCipher)
+- ✅ Model Downloads Pinned & Verified by SHA-256
 
 **Tech Stack**
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![AI](https://img.shields.io/badge/AI-Powered-FF6B6B?style=flat-square)
+![Gemma](https://img.shields.io/badge/Gemma_4-4285F4?style=flat-square&logo=google&logoColor=white)
+![llama.cpp](https://img.shields.io/badge/llama.cpp-333333?style=flat-square)
 
 **Live Apps**
 
@@ -359,7 +357,7 @@ Built under **United Group**.
 
 ---
 
-## 🧳 WanderNest – Tour Booking Platform
+## 🧳 TourifyX – Travel Marketplace & Tour Booking
 
 > Complete tour booking system built end-to-end as a client project: travelers discover and book tour packages from a Flutter app, admins manage everything from a React back office, all backed by one Node.js API.
 
@@ -472,6 +470,5 @@ Bangladesh Army International University of Science and Technology (BAIUST) — 
 ---
 
 <p align="center">
-  <i>💡 Building scalable products through Flutter, Full Stack Engineering, Cloud Infrastructure, and AI Integration.</i>
+  <i>💡 From customer problem to production: full-stack engineering and practical AI.</i>
 </p>
-update this md file 📍 Station by Chef's Table – UIU should be line below
