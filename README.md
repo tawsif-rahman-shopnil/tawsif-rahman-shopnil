@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.png" />
-    <img src="./assets/name-light.png" alt="Tawsif Rahman Shopnil" width="460" />
-  </picture>
+  <img src="./assets/name-dark.png" alt="Tawsif Rahman Shopnil" width="460" />
 </p>
 
 <h3 align="center">Full-Stack Developer | Forward Deployed Engineer | Flutter, React & Node.js</h3>
