@@ -152,7 +152,7 @@ The customer app is published on **Google Play** and the **Apple App Store**.
 
 > A personal finance app for Bangladesh. Type a sentence, or add bKash, Nagad, Rocket, and bank SMS, and check the entries before they are saved. Records stay encrypted on the phone.
 
-📖 [Read the guide: how to track income and expenses in taka](https://tawsifrahmanshopnil.com/apps/pocket-hishab/)
+📖 [Read the full Pocket Hishab user guide](https://tawsifrahmanshopnil.com/apps/pocket-hishab/)
 
 **Features**
 
@@ -189,7 +189,7 @@ The customer app is published on **Google Play** and the **Apple App Store**.
 
 > Small habits. A fuller life. Built independently, from concept and design to publishing.
 
-📖 [Read the guide: how to keep a habit going on hard days](https://tawsifrahmanshopnil.com/apps/habitup/)
+📖 [Read the full HabitUp user guide](https://tawsifrahmanshopnil.com/apps/habitup/)
 
 **Features**
 
@@ -225,7 +225,7 @@ The customer app is published on **Google Play** and the **Apple App Store**.
 
 > Decode helps you look at a text, chat screenshot, or everyday situation and separate facts from assumptions. The AI runs on your phone.
 
-📖 [Read the guide: how to read a message without guessing](https://tawsifrahmanshopnil.com/apps/decode/)
+📖 [Read the full Decode user guide](https://tawsifrahmanshopnil.com/apps/decode/)
 
 **Features**
 
