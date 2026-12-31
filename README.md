@@ -29,7 +29,7 @@
 
 I'm a **Full-Stack Developer and Forward Deployed Engineer** with **3+ years** of professional experience building mobile applications, enterprise software, web platforms, and backend systems.
 
-My primary expertise is in **Flutter, React, Laravel, Node.js, and FastAPI**. I've delivered enterprise-grade solutions for **Gazi Group, First Capital Securities**, restaurant chains, and travel platforms across Bangladesh — and independently designed, built, and published **three AI-powered apps**, with LLM features that range from cloud APIs to a model running on the phone.
+My primary expertise is in **Flutter, React, Laravel, Node.js, and FastAPI**. I've delivered enterprise-grade solutions for **Gazi Group, First Capital Securities**, restaurant chains, and travel platforms across Bangladesh — and independently designed, built, and published **three apps**, each with optional AI that runs on the phone instead of in the cloud.
 
 I like owning a problem from architecture through deployment and support, and building practical AI features with structured output, fallbacks, and human review. I am open to **full-stack and Forward Deployed Engineer** roles.
 
@@ -39,7 +39,7 @@ I like owning a problem from architecture through deployment and support, and bu
 
 🚀 &nbsp; Delivered **10+ Production Applications**  
 📱 &nbsp; **8+ Apps Live** on Google Play Store & Apple App Store  
-🤖 &nbsp; Independently Built & Published **3 AI-Powered Apps** (Gemini, Groq & on-device Gemma)  
+🤖 &nbsp; Independently Built & Published **3 Apps with On-Device AI** (Gemma 4 through llama.cpp & LiteRT-LM)  
 🏢 &nbsp; Delivered **Enterprise Solutions** for Gazi Group & First Capital Securities  
 🍽️ &nbsp; Built Restaurant Ordering, Healthcare, Fintech, Travel, POS & Marketplace Platforms  
 ☁️ &nbsp; Experience with **AWS & CI/CD Pipelines**
@@ -85,6 +85,7 @@ I like owning a problem from architecture through deployment and support, and bu
   <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
   <img src="https://img.shields.io/badge/On--Device_Gemma-4285F4?style=for-the-badge" />
   <img src="https://img.shields.io/badge/llama.cpp-333333?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LiteRT--LM-FF6F00?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge" />
   <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot" />
 </p>
@@ -145,29 +146,31 @@ The customer app is published on **Google Play** and the **Apple App Store**.
 
 ---
 
-### 💰 Pocket Hishab – AI-Powered Personal Finance
+### 💰 Pocket Hishab – Private Personal Finance
 
 <img src="./assets/pocket-hishab.jpg" alt="Pocket Hishab app screens" width="100%" />
 
-> A personal finance app that turns bKash, Nagad, Rocket, and bank SMS into structured transactions.
+> A personal finance app for Bangladesh. Type a sentence, or add bKash, Nagad, Rocket, and bank SMS, and check the entries before they are saved. Records stay encrypted on the phone.
 
 📖 [Read the guide: how to track income and expenses in taka](https://tawsifrahmanshopnil.com/apps/pocket-hishab/)
 
 **Features**
 
-- 🤖 Gemini SMS Parsing with a Rule-Based Fallback
-- 👀 User Review for Unclear Transactions
-- 📊 AI Spending Insights, Wallets & Budgets
-- 💸 Expense & Income Tracking
-- 🏆 Savings Score & Achievement System
-- 🔐 Biometric Authentication
-- 📱 Modern Cross-Platform Experience
+- ✍️ Typed or Spoken Entry in Bangla & English
+- 💬 On-Phone Reading of bKash, Nagad, Rocket & Bank SMS
+- 👀 User Review before Anything Is Saved
+- 📊 Budgets, Savings (DPS, FDR & Gold) & Loans
+- 🧠 Optional On-Device Gemma 4, with Amounts Checked in Code
+- 🔐 Encrypted Offline Database (SQLCipher) & App Lock
+- ☁️ Password-Locked Backups, Excel & CSV Export
 
 **Tech Stack**
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Gemma](https://img.shields.io/badge/Gemma_4-4285F4?style=flat-square&logo=google&logoColor=white)
+![LiteRT-LM](https://img.shields.io/badge/LiteRT--LM-FF6F00?style=flat-square)
+![SQLCipher](https://img.shields.io/badge/SQLCipher-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_AI-4285F4?style=flat-square&logo=google&logoColor=white)
 
 **Live Apps**
 
@@ -195,19 +198,23 @@ The customer app is published on **Google Play** and the **Apple App Store**.
 - 🪜 Rescue Ladder with Smaller Starter Steps
 - 📈 Consistency & Streak History (7, 30 & 90 days)
 - ⏰ Custom Alarms & Quiet Hours
-- 🤝 Accountability Mates with Selective Sharing
-- 🤖 Opt-In AI Mate (LLM behind a Supabase Edge Function)
+- 🤝 Mate Chats with Selective Sharing
+- 🤖 Opt-In AI Mate Running On-Device (Gemma 4)
 
 **Tech Stack**
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Gemma](https://img.shields.io/badge/Gemma_4-4285F4?style=flat-square&logo=google&logoColor=white)
+![LiteRT-LM](https://img.shields.io/badge/LiteRT--LM-FF6F00?style=flat-square)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![LLM](https://img.shields.io/badge/LLM-Edge_Function-F55036?style=flat-square)
 
 **Live Apps**
 
 <a href="https://play.google.com/store/apps/details?id=com.mtrs.habit_ai">
   <img src="https://img.shields.io/badge/Google_Play-Download-3DDC84?style=for-the-badge&logo=google-play&logoColor=white" />
+</a>
+<a href="https://apps.apple.com/app/id6852385347">
+  <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" />
 </a>
 
 ---
@@ -239,6 +246,9 @@ The customer app is published on **Google Play** and the **Apple App Store**.
 
 <a href="https://play.google.com/store/apps/details?id=com.mtrs.decode">
   <img src="https://img.shields.io/badge/Google_Play-Download-3DDC84?style=for-the-badge&logo=google-play&logoColor=white" />
+</a>
+<a href="https://apps.apple.com/app/id6852392381">
+  <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" />
 </a>
 
 ---
@@ -312,7 +322,7 @@ Healthcare platform connecting patients with doctors and caregivers.
 
 <img src="./assets/zab-bot.jpg" alt="ZAB BOT app screens" width="100%" />
 
-> The same investor platform for other brokerages, used by **10 securities firms**.
+> **Solely developed.** The same investor platform for other brokerages, used by **10 securities firms**.
 
 **Live Apps**
 
@@ -326,7 +336,7 @@ Healthcare platform connecting patients with doctors and caregivers.
 
 <img src="./assets/zab-prottoy.jpg" alt="ZAB Prottoy app screens" width="100%" />
 
-> View-only investor app for **First Capital Securities Ltd.**
+> **Solely developed.** View-only investor app for **First Capital Securities Ltd.**
 
 **Features**
 
