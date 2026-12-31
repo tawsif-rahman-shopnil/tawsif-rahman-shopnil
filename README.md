@@ -293,7 +293,7 @@ The customer app is published on **Google Play** and the **Apple App Store**.
 
 <img src="./assets/ejotno.jpg" alt="eJOTNO app screens" width="100%" />
 
-Healthcare platform connecting patients with doctors and caregivers.
+> **Solely developed.** Healthcare platform connecting patients with doctors and caregivers.
 
 **My Contributions**
 
